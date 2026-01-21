@@ -1,0 +1,590 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.index2main {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Header Styles */
+.headerdiv {
+  width: 100%;
+  height: 120px;
+  display: flex;
+  position: fixed;
+  z-index: 10;
+  background-color: white;
+  align-items: center;
+  padding: 0 20px;
+}
+
+#mainheader1 {
+  height: 100%;
+  width: 40%;
+  display: flex;
+  align-items: center;
+}
+
+.headerul {
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100%;
+}
+
+a {
+  list-style: none;
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+}
+
+#mainheader2 {
+  height: 100%;
+  width: 25%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#mainheader2 h1 {
+  font-size: 50px;
+  font-family: "Poppins", sans-serif;
+}
+
+#mainheader3 {
+  height: 100%;
+  width: 35%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 30px;
+  font-size: 24px;
+  font-weight: 100;
+  padding: 10px;
+}
+
+.header-icon-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.icon-text {
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.mobile-header-toggle {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Hero Section */
+.hero-section {
+  position: relative;
+  width: 100%;
+}
+
+.women1bg {
+  width: 100%;
+  position: relative;
+  padding-top: 120px;
+}
+
+.womenbgdiv {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  max-width: 800px;
+  color: white;
+  font-size: 30px;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  padding: 20px;
+}
+
+.womenbgdiv h6 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-size: 15px;
+  padding: 20px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* FAQ Section */
+.faq-section {
+  width: 100%;
+}
+
+.index4div {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 100px 200px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.index4div h4 {
+  font-size: 30px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.index4inner {
+  width: 100%;
+  min-height: 100px;
+  background-color: rgb(237, 235, 235);
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.index4inner:hover {
+  background-color: rgb(225, 225, 225);
+}
+
+.index4inner .div1 {
+  width: 7%;
+  min-width: 80px;
+  padding: 20px;
+  font-size: 22px;
+  background-color: rgb(195, 193, 193);
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.index4inner .div2 {
+  width: 7%;
+  min-width: 80px;
+  padding: 20px;
+  font-size: 22px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.index4inner .div3 {
+  width: 86%;
+  padding: 20px 30px;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+}
+
+/* Footer */
+footer {
+  background-color: #f9f9f9;
+}
+
+.index9upper {
+  width: 100%;
+  padding: 30px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.index9upper h6 {
+  font-weight: 100;
+  color: rgb(55, 55, 55);
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.index9div1, .index9div4, .index9div3 {
+  padding: 10px;
+  flex: 1;
+  min-width: 250px;
+}
+
+.index9div1 i, .index9div4 i, .index9div3 i {
+  font-size: 24px;
+  color: rgb(23, 2, 2);
+}
+
+.index9main {
+  padding: 50px 20px;
+  background-color: rgb(240, 235, 230);
+}
+
+.index9inner {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.index9div {
+  flex: 1;
+  min-width: 250px;
+  padding: 20px;
+}
+
+.index9div2 {
+  margin-top: 20px;
+}
+
+.payment-image {
+  max-width: 100%;
+  height: auto;
+}
+
+.index9para2 {
+  font-weight: 300;
+  color: rgb(74, 74, 74);
+  padding-top: 20px;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+}
+
+.index9heading {
+  font-size: 18px;
+  font-family: "Poppins", sans-serif;
+  padding-bottom: 20px;
+  font-weight: 600;
+}
+
+.index9ul {
+  list-style: none;
+  font-size: 16px;
+  font-weight: 300;
+  color: rgb(74, 74, 74);
+  line-height: 2.5;
+  font-family: "Poppins", sans-serif;
+}
+
+.index9ul li {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.index9ul li:hover {
+  color: #000;
+}
+
+.index9para {
+  font-weight: 300;
+  color: rgb(74, 74, 74);
+  padding-top: 20px;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+}
+
+.index9input {
+  width: 100%;
+  max-width: 300px;
+  height: 50px;
+  margin-top: 20px;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  padding: 0 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.index9icon {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.index9icon i {
+  font-size: 20px;
+  color: #555;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.index9icon i:hover {
+  color: #000;
+}
+
+.index9end {
+  margin-top: 40px;
+}
+
+.index9para3 {
+  font-weight: 200;
+  color: rgb(74, 74, 74);
+  margin-top: 20px;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+}
+
+.indexenddisplay {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 16px;
+  font-weight: 300;
+  font-family: "Poppins", sans-serif;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.indexenddisplay h6 {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.indexenddisplay h6:hover {
+  color: #000;
+}
+
+
+
+
+/* Media Queries for Responsive Design */
+
+
+@media (max-width: 1199px) {
+  .index4div {
+    padding: 80px 100px;
+  }
+  
+
+  
+  .womenbgdiv {
+    max-width: 600px;
+    font-size: 26px;
+  }
+}
+
+
+@media (max-width: 991px) {
+  .headerdiv {
+    height: 100px;
+    padding: 0 15px;
+  }
+  
+  #mainheader2 h1 {
+    font-size: 40px;
+  }
+  
+  #mainheader3 {
+    gap: 20px;
+    font-size: 20px;
+  }
+  
+  .index4div {
+    padding: 60px 50px;
+  }
+  
+  .index4inner .div1,
+  .index4inner .div2 {
+    min-width: 60px;
+    font-size: 18px;
+    padding: 15px;
+  }
+  
+  .index4inner .div3 {
+    font-size: 16px;
+    padding: 15px 20px;
+  }
+  
+  
+ 
+  
+  .womenbgdiv {
+    max-width: 500px;
+    font-size: 22px;
+  }
+  
+  .womenbgdiv h6 {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+    
+  .index9upper {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+  
+  .index9div1, .index9div4, .index9div3 {
+    width: 100%;
+  }
+
+
+}
+
+
+@media (max-width: 767px) {
+  .headerdiv {
+    height: 80px;
+    justify-content: space-between;
+  }
+  
+  .mobile-header-toggle {
+    display: block;
+    width: 33%;
+  }
+  
+  #mainheader1 {
+    display: none;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    height: auto;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+  }
+  
+  #mainheader1.active {
+    display: block;
+  }
+  
+  .headerul {
+    flex-direction: column;
+    padding: 20px;
+    gap: 15px;
+  }
+  
+  #mainheader2 {
+    width: 34%;
+  }
+  
+  #mainheader2 h1 {
+    font-size: 32px;
+  }
+  
+  #mainheader3 {
+    width: 33%;
+    gap: 10px;
+    font-size: 18px;
+  }
+  
+  .icon-text {
+    display: none;
+  }
+  
+  .women1bg {
+    padding-top: 80px;
+  }
+  
+  .womenbgdiv {
+    position: relative;
+    top: 0;
+    left: 0;
+    transform: none;
+    background-color: rgba(0,0,0,0.7);
+    padding: 40px 20px;
+    margin-top: -4px;
+  }
+  
+  .index4div {
+    padding: 40px 20px;
+  }
+  
+  .index4div h4 {
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+  
+  .index4inner {
+    min-height: 80px;
+  }
+  
+  .index4inner .div1,
+  .index4inner .div2 {
+    min-width: 50px;
+    font-size: 16px;
+    padding: 10px;
+  }
+  
+  .index4inner .div3 {
+    font-size: 14px;
+    padding: 10px 15px;
+  }
+  
+   .index9inner {
+    flex-direction: column;
+  }
+  
+  .index9div {
+    width: 100%;
+  }
+  
+  .indexenddisplay {
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+  
+
+}
+
+@media (max-width: 479px) {
+  .headerdiv {
+    height: 70px;
+  }
+  
+  #mainheader2 h1 {
+    font-size: 28px;
+  }
+  
+  #mainheader3 {
+    font-size: 16px;
+  }
+  
+  .womenbgdiv h4 {
+    font-size: 20px;
+  }
+  
+  .index4inner .div1,
+  .index4inner .div2 {
+    min-width: 40px;
+    font-size: 14px;
+  }
+  
+  .index4inner .div3 {
+    font-size: 13px;
+  }
+  
+  .index9upper h6 {
+    font-size: 12px;
+    flex-direction: column;
+    gap: 5px;
+    text-align: center;
+  }
+  
+  .index9div1 i,
+  .index9div4 i,
+  .index9div3 i {
+    font-size: 20px;
+  }
+}

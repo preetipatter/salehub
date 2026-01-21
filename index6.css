@@ -1,0 +1,682 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.index2main {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* Header Styles */
+.headerdiv {
+    width: 100%;
+    height: 120px;
+    display: flex;
+    position: fixed;
+    z-index: 10;
+    background-color: white;
+    align-items: center;
+    padding: 0 20px;
+}
+
+#mainheader1 {
+    width: 40%;
+}
+
+.headerul {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #555;
+}
+
+#mainheader2 {
+    width: 25%;
+    text-align: center;
+}
+
+#mainheader2 h1 {
+    font-size: 50px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+}
+
+#mainheader3 {
+    width: 35%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+    font-size: 24px;
+    padding-right: 20px;
+}
+
+#mainheader3 h6 {
+    font-size: 14px;
+    font-weight: 400;
+}
+
+/* Hero Section */
+.women1bg {
+    width: 100%;
+    position: relative;
+    padding-top: 120px;
+}
+
+.women1bg img {
+    width: 100%;
+    height: auto;
+    max-height: 600px;
+    object-fit: cover;
+}
+
+.womenbgdiv {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    width: 90%;
+    max-width: 800px;
+}
+
+.womenbgdiv h4 {
+    font-size: 60px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.womenbgdiv h6 {
+    font-size: 18px;
+    font-weight: 300;
+    opacity: 0.9;
+}
+
+/* Contact Info Cards */
+.index4div {
+    width: 100%;
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    padding: 0 20px;
+    flex-wrap: wrap;
+}
+
+.index4card {
+    flex: 1;
+    min-width: 250px;
+    max-width: 300px;
+    padding: 30px;
+    text-align: center;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.index4card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.index4card h4 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.index4card p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.index4card h6 {
+    font-size: 16px;
+    color: #444;
+    font-weight: 500;
+}
+
+.index4icon {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    font-size: 20px;
+    color: #666;
+}
+
+.index4icon i {
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.index4icon i:hover {
+    color: #333;
+}
+
+/* Map Section */
+.indx4map {
+    width: 100%;
+    margin-top: 40px;
+    padding: 0 20px;
+}
+
+.indx4map iframe {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Contact Form */
+.index4form {
+    width: 100%;
+    margin-top: 60px;
+    padding: 0 20px;
+}
+
+.index4form h1 {
+    font-size: 50px;
+    text-align: center;
+    padding: 30px 0;
+    font-weight: 700;
+    color: #333;
+}
+
+.forminner {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.forminner .one {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.oneinput {
+    flex: 1;
+    min-width: 250px;
+    height: 50px;
+    border: none;
+    border-bottom: 2px solid #ddd;
+    font-size: 16px;
+    padding: 0 10px;
+    transition: border-color 0.3s;
+}
+
+.oneinput:focus {
+    border-bottom-color: #333;
+    outline: none;
+}
+
+.twoinput {
+    width: 100%;
+    height: 50px;
+    border: none;
+    border-bottom: 2px solid #ddd;
+    font-size: 16px;
+    padding: 0 10px;
+    margin-bottom: 30px;
+    transition: border-color 0.3s;
+}
+
+.twoinput:focus {
+    border-bottom-color: #333;
+    outline: none;
+}
+
+.threeinput {
+    width: 100%;
+    height: 150px;
+    border: none;
+    border-bottom: 2px solid #ddd;
+    font-size: 16px;
+    padding: 10px;
+    resize: vertical;
+    margin-bottom: 40px;
+    transition: border-color 0.3s;
+}
+
+.threeinput:focus {
+    border-bottom-color: #333;
+    outline: none;
+}
+
+.four {
+    text-align: center;
+}
+
+.four button {
+    background-color: #333;
+    color: white;
+    padding: 15px 50px;
+    border: none;
+    border-radius: 4px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.four button:hover {
+    background-color: #555;
+}
+
+/* Footer */
+footer {
+  background-color: #f9f9f9;
+}
+
+.index9upper {
+  width: 100%;
+  padding: 30px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.index9upper h6 {
+  font-weight: 100;
+  color: rgb(55, 55, 55);
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.index9div1, .index9div4, .index9div3 {
+  padding: 10px;
+  flex: 1;
+  min-width: 250px;
+}
+
+.index9div1 i, .index9div4 i, .index9div3 i {
+  font-size: 24px;
+  color: rgb(23, 2, 2);
+}
+
+.index9main {
+  padding: 50px 20px;
+  background-color: rgb(240, 235, 230);
+}
+
+.index9inner {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.index9div {
+  flex: 1;
+  min-width: 250px;
+  padding: 20px;
+}
+
+.index9div2 {
+  margin-top: 20px;
+}
+
+.payment-image {
+  max-width: 100%;
+  height: auto;
+}
+
+.index9para2 {
+  font-weight: 300;
+  color: rgb(74, 74, 74);
+  padding-top: 20px;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+}
+
+.index9heading {
+  font-size: 18px;
+  font-family: "Poppins", sans-serif;
+  padding-bottom: 20px;
+  font-weight: 600;
+}
+
+.index9ul {
+  list-style: none;
+  font-size: 16px;
+  font-weight: 300;
+  color: rgb(74, 74, 74);
+  line-height: 2.5;
+  font-family: "Poppins", sans-serif;
+}
+
+.index9ul li {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.index9ul li:hover {
+  color: #000;
+}
+
+.index9para {
+  font-weight: 300;
+  color: rgb(74, 74, 74);
+  padding-top: 20px;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+}
+
+.index9input {
+  width: 100%;
+  max-width: 300px;
+  height: 50px;
+  margin-top: 20px;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  padding: 0 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.index9icon {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.index9icon i {
+  font-size: 20px;
+  color: #555;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.index9icon i:hover {
+  color: #000;
+}
+
+.index9end {
+  margin-top: 40px;
+}
+
+.index9para3 {
+  font-weight: 200;
+  color: rgb(74, 74, 74);
+  margin-top: 20px;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+}
+
+.indexenddisplay {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 16px;
+  font-weight: 300;
+  font-family: "Poppins", sans-serif;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.indexenddisplay h6 {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.indexenddisplay h6:hover {
+  color: #000;
+}
+
+
+
+/* Media Queries */
+
+
+@media screen and (max-width: 1024px) {
+    .headerdiv {
+        height: 100px;
+        padding: 0 15px;
+    }
+    
+    #mainheader2 h1 {
+        font-size: 40px;
+    }
+    
+    .headerul a {
+        font-size: 14px;
+    }
+    
+    #mainheader3 {
+        gap: 20px;
+        font-size: 20px;
+    }
+    
+    .womenbgdiv h4 {
+        font-size: 50px;
+    }
+    
+    .index4form h1 {
+        font-size: 40px;
+    }
+    
+    .forminner {
+        padding: 0 15px;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+    .headerdiv {
+        height: 80px;
+        flex-wrap: wrap;
+        position: relative;
+    }
+    
+    #mainheader1 {
+        order: 1;
+        width: 100%;
+        padding: 10px 0;
+    }
+    
+    #mainheader2 {
+        order: 0;
+        width: 50%;
+        text-align: left;
+        padding-left: 15px;
+    }
+    
+    #mainheader3 {
+        order: 2;
+        width: 50%;
+        justify-content: flex-end;
+        padding-right: 15px;
+    }
+    
+    #mainheader2 h1 {
+        font-size: 35px;
+    }
+    
+    .headerul {
+        justify-content: space-between;
+        padding: 0 10px;
+    }
+    
+    .headerul a {
+        font-size: 13px;
+    }
+    
+    .women1bg {
+        padding-top: 80px;
+    }
+    
+    .womenbgdiv {
+        width: 95%;
+    }
+    
+    .womenbgdiv h4 {
+        font-size: 40px;
+    }
+    
+    .womenbgdiv h6 {
+        font-size: 16px;
+    }
+    
+    .index4div {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .index4card {
+        width: 100%;
+        max-width: 400px;
+    }
+    
+    .index4form h1 {
+        font-size: 35px;
+        padding: 20px 0;
+    }
+    
+    .four button {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+    
+
+   
+   
+   
+   
+   
+   
+    }
+
+
+
+
+
+
+
+@media screen and (max-width: 480px) {
+    .headerdiv {
+        height: auto;
+        flex-direction: column;
+        padding: 10px;
+    }
+    
+    #mainheader1, #mainheader2, #mainheader3 {
+        width: 100%;
+        text-align: center;
+        padding: 10px 0;
+    }
+    
+    #mainheader2 h1 {
+        font-size: 30px;
+    }
+    
+    .headerul {
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+    
+    .headerul a {
+        font-size: 12px;
+    }
+    
+    #mainheader3 {
+        justify-content: center;
+        gap: 15px;
+    }
+    
+    .women1bg {
+        padding-top: 160px;
+    }
+    
+    .womenbgdiv h4 {
+        font-size: 30px;
+    }
+    
+    .womenbgdiv h6 {
+        font-size: 14px;
+    }
+    
+    .index4card {
+        padding: 20px 15px;
+    }
+    
+    .index4form h1 {
+        font-size: 28px;
+    }
+    
+    .forminner {
+        padding: 0 10px;
+    }
+    
+    .oneinput {
+        min-width: 100%;
+    }
+    
+    .four button {
+        padding: 12px 30px;
+        font-size: 16px;
+    }
+    
+    
+
+}
+
+
+@media screen and (max-width: 320px) {
+    .headerul a {
+        font-size: 11px;
+    }
+    
+    #mainheader2 h1 {
+        font-size: 25px;
+    }
+    
+    .womenbgdiv h4 {
+        font-size: 25px;
+    }
+    
+    .index4form h1 {
+        font-size: 24px;
+    }
+    
+    .index4card h4 {
+        font-size: 18px;
+    }
+    
+    .index4card p, .index4card h6 {
+        font-size: 14px;
+    }
+}

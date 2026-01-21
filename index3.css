@@ -1,0 +1,1150 @@
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+.index2main {
+  width: 100%;
+}
+
+.headerdiv {
+  width: 100%;
+  height: 120px;
+  display: flex;
+  position: fixed;
+  z-index: 10;
+  background-color: white;
+}
+
+#mainheader1 {
+  height: 100%;
+  width: 40%;
+}
+
+.headerul {
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+a {
+  list-style: none;
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+}
+
+#mainheader2 {
+  height: 100%;
+  width: 25%;
+  text-align: center;
+  padding-top: 30px;
+}
+
+#mainheader2 h1 {
+  font-size: 50px;
+  font-family: "Poppins", sans-serif;
+}
+
+#mainheader3 {
+  height: 100%;
+  width: 35%;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  gap: 60px;
+  font-size: 30px;
+  font-weight: 100;
+  padding: 10px;
+}
+
+/* index2heading */
+.women1bg {
+  width: 100%;
+  position: relative;
+  padding-top: 100px;
+}
+
+.womenbgdiv {
+  position: absolute;
+  bottom: 390px;
+  left: 500px;
+  width: 800px;
+  height: 200px;
+  font-size: 30px;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  color: white;
+}
+
+.womenbgdiv h6 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-size: 15px;
+  padding: 20px;
+}
+
+.womenindex2 {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+}
+
+.womenleftsidebar {
+  width: 25%;
+  margin-top: 100px;
+  margin-left: 50px;
+}
+
+.womenheading1 {
+  font-size: 13px;
+  font-weight: 300;
+  font-family: "Poppins", sans-serif;
+}
+
+h6 i {
+  font-size: 14px;
+}
+
+.womenrightsidebar {
+  height: 100%;
+  width: 75%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  padding: 50px;
+  margin-top: 50px;
+}
+
+.womencard {
+  margin-top: 50px;
+  width: 30%;
+  height: 600px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0px 0px 3px 0px rgb(236, 233, 233);
+}
+
+.fullcard {
+  height: 100%;
+  width: 100%;
+  position: relative;
+  transition-property: transform;
+  transition-duration: 3s;
+  transition-timing-function: linear;
+}
+
+.imagecard {
+  position: absolute;
+  width: 100%;
+  height: 75%;
+  top: 0;
+}
+
+.imagecardhover {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 75%;
+  display: none;
+}
+
+.fullcard:hover .imagecardhover {
+  display: block;
+}
+
+.contentcard {
+  bottom: 0;
+  position: absolute;
+  width: 100%;
+  height: 25%;
+}
+
+.cardcontent {
+  font-size: 18px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  color: rgb(156, 155, 155);
+}
+
+.index4img {
+  width: 100%;
+  height: 100%;
+}
+
+.cardcontent:hover {
+  text-decoration: underline;
+  font-size: 18px;
+}
+
+.icon {
+  padding: 15px;
+  font-size: 16px;
+}
+
+.cardprice {
+  font-size: 18px;
+  font-family: "Poppins", sans-serif;
+  padding-left: 10px;
+}
+
+.womenheading1 {
+  font-size: 23px;
+}
+
+.menicon1 {
+  font-size: 20px;
+}
+
+.menheading2 {
+  font-size: 16px;
+}
+
+.mensidebarbtn1 {
+  width: 470px;
+  height: 100px;
+  display: flex;
+  gap: 20px;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.mensidebardiv1 {
+  width: 200px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: rgb(227, 226, 226);
+  font-size: 30px;
+  padding-top: 10px;
+  padding-left: 20px;
+}
+
+.subtractsign {
+  font-size: 40px;
+}
+
+.mensidebarbtn2 {
+  width: 470px;
+  height: 100px;
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mensidebardiv2 {
+  width: 200px;
+  height: 50px;
+  border-radius: 10px;
+  font-size: 25px;
+  padding-top: 10px;
+}
+
+.subractsign2 {
+  font-size: 30px;
+  margin-left: 150px;
+}
+
+.mensidebarbtn3 {
+  width: 470px;
+  height: 50px;
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: -15px;
+}
+
+.mensidebardiv3 {
+  width: 250px;
+  height: 35px;
+  font-size: 25px;
+  padding-top: 10px;
+  padding-left: 20px;
+}
+
+.menlabel {
+  font-size: 16px;
+  font-weight: 100;
+  font-family: "Poppins", sans-serif;
+}
+
+.subractsign3 {
+  font-size: 20px;
+  font-weight: 100;
+  margin-left: 150px;
+}
+
+.menbtn {
+  width: 450px;
+  height: 60px;
+}
+
+.menbtn button {
+  margin-left: 370px;
+  font-size: 16px;
+  border: none;
+  width: 70px;
+  margin-top: 15px;
+  height: 30px;
+  border-radius: 10px;
+}
+
+.menbtn button:hover {
+  background-color: black;
+  color: white;
+}
+
+.index6circle {
+  width: 400px;
+  height: 60px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-left: -15px;
+}
+
+.circle {
+  width: 35px;
+  height: 35px;
+  border: 2px solid grey;
+  border-radius: 50%;
+}
+
+.circle:hover {
+  border: 2px solid rgb(21, 14, 14);
+}
+
+#circlecolor1 {
+  background-color: rgb(250, 250, 132);
+}
+
+#circlecolor2 {
+  background-color: rgb(31, 161, 222);
+}
+
+#circlecolor3 {
+  background-color: rgb(243, 101, 148);
+}
+
+#circlecolor5 {
+  background-color: blueviolet;
+}
+
+#circlecolor6 {
+  background-color: greenyellow;
+}
+
+#circlecolor7 {
+  background-color: brown;
+}
+
+.mentag {
+  width: 400px;
+  height: 200px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.taginner {
+  width: 90px;
+  height: 30px;
+  border: 1px solid rgb(198, 195, 195);
+  font-size: 16px;
+  font-weight: 200;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  padding-top: 7px;
+}
+
+.taginner:hover {
+  background-color: black;
+  color: white;
+}
+
+/* footer */
+footer {
+  background-color: #f9f9f9;
+}
+
+.index9upper {
+  width: 100%;
+  padding: 30px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.index9upper h6 {
+  font-weight: 100;
+  color: rgb(55, 55, 55);
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.index9div1, .index9div4, .index9div3 {
+  padding: 10px;
+  flex: 1;
+  min-width: 250px;
+}
+
+.index9div1 i, .index9div4 i, .index9div3 i {
+  font-size: 24px;
+  color: rgb(23, 2, 2);
+}
+
+.index9main {
+  padding: 50px 20px;
+  background-color: rgb(240, 235, 230);
+}
+
+.index9inner {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.index9div {
+  flex: 1;
+  min-width: 250px;
+  padding: 20px;
+}
+
+.index9div2 {
+  margin-top: 20px;
+}
+
+.payment-image {
+  max-width: 100%;
+  height: auto;
+}
+
+.index9para2 {
+  font-weight: 300;
+  color: rgb(74, 74, 74);
+  padding-top: 20px;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+}
+
+.index9heading {
+  font-size: 18px;
+  font-family: "Poppins", sans-serif;
+  padding-bottom: 20px;
+  font-weight: 600;
+}
+
+.index9ul {
+  list-style: none;
+  font-size: 16px;
+  font-weight: 300;
+  color: rgb(74, 74, 74);
+  line-height: 2.5;
+  font-family: "Poppins", sans-serif;
+}
+
+.index9ul li {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.index9ul li:hover {
+  color: #000;
+}
+
+.index9para {
+  font-weight: 300;
+  color: rgb(74, 74, 74);
+  padding-top: 20px;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+}
+
+.index9input {
+  width: 100%;
+  max-width: 300px;
+  height: 50px;
+  margin-top: 20px;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  padding: 0 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.index9icon {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.index9icon i {
+  font-size: 20px;
+  color: #555;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.index9icon i:hover {
+  color: #000;
+}
+
+.index9end {
+  margin-top: 40px;
+}
+
+.index9para3 {
+  font-weight: 200;
+  color: rgb(74, 74, 74);
+  margin-top: 20px;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+}
+
+.indexenddisplay {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 16px;
+  font-weight: 300;
+  font-family: "Poppins", sans-serif;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.indexenddisplay h6 {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.indexenddisplay h6:hover {
+  color: #000;
+}
+
+
+/*  MEDIA QUERIES */
+
+
+.mobile-menu-toggle {
+  display: none;
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 100;
+  font-size: 24px;
+  cursor: pointer;
+  background: white;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.mobile-filter-toggle {
+  display: none;
+  position: fixed;
+  top: 70px;
+  left: 0;
+  width: 100%;
+  background: white;
+  padding: 10px 20px;
+  z-index: 9;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.mobile-filter-toggle button {
+  background: #333;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.filter-header {
+  display: none;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.close-filters {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 30px;
+  cursor: pointer;
+  color: #333;
+}
+
+.clear-all {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.mobile-filter-actions {
+  display: none;
+}
+
+.mobile-filter-actions .apply-filters {
+  width: 100%;
+  padding: 15px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.mobile-menu-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  z-index: 1000;
+}
+
+.mobile-menu-overlay.active {
+  display: block;
+}
+
+.mobile-menu-content {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 80%;
+  max-width: 300px;
+  height: 100%;
+  background: white;
+  padding: 20px;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+}
+
+.mobile-menu-overlay.active .mobile-menu-content {
+  transform: translateX(0);
+}
+
+.mobile-menu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.mobile-menu-header h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 24px;
+}
+
+.close-mobile-menu {
+  background: none;
+  border: none;
+  font-size: 30px;
+  cursor: pointer;
+  color: #333;
+}
+
+.mobile-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.mobile-nav a {
+  text-decoration: none;
+  color: #333;
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.mobile-icons {
+  margin-top: 30px;
+}
+
+.mobile-icon-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.mobile-icon-item i {
+  font-size: 20px;
+  color: #333;
+}
+
+.mobile-icon-item span {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+}
+
+
+@media (min-width: 1200px) {
+  .womencard {
+    width: 30%;
+  }
+}
+
+@media (max-width: 1199px) {
+  .headerdiv {
+    height: 100px;
+  }
+  
+  #mainheader2 h1 {
+    font-size: 40px;
+  }
+  
+  #mainheader3 {
+    gap: 40px;
+  }
+  
+  .womenbgdiv {
+    bottom: 300px;
+    left: 400px;
+    width: 600px;
+  }
+  
+  .womenleftsidebar {
+    width: 30%;
+  }
+  
+  .womenrightsidebar {
+    width: 70%;
+  }
+  
+  .womencard {
+    width: 45%;
+  }
+  
+  .mensidebarbtn1,
+  .mensidebarbtn2,
+  .mensidebarbtn3 {
+    width: 100%;
+  }
+  
+  .mensidebardiv1,
+  .mensidebardiv2 {
+    width: 150px;
+  }
+  
+  .mensidebardiv3 {
+    width: 180px;
+  }
+  
+  .menbtn button {
+    margin-left: 250px;
+  }
+  
+  .index6circle {
+    width: 100%;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    height: auto;
+    padding: 10px 0;
+  }
+  
+  .mentag {
+    width: 100%;
+  }
+  
+  
+}
+
+@media (max-width: 991px) {
+  .headerdiv {
+    height: 80px;
+  }
+  
+  .headerul {
+    display: none;
+  }
+  
+  .mobile-menu-toggle {
+    display: block;
+  }
+  
+  #mainheader1 {
+    display: none;
+  }
+  
+  #mainheader2 {
+    width: 50%;
+    padding-top: 20px;
+  }
+  
+  #mainheader2 h1 {
+    font-size: 30px;
+  }
+  
+  #mainheader3 {
+    width: 50%;
+    justify-content: center;
+    gap: 30px;
+  }
+  
+  .women1bg {
+    padding-top: 80px;
+  }
+  
+  .womenbgdiv {
+    bottom: 200px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    font-size: 24px;
+  }
+  
+  .womenbgdiv h6 {
+    font-size: 14px;
+    padding: 10px;
+  }
+  
+  .womenindex2 {
+    flex-direction: column;
+  }
+  
+  .mobile-filter-toggle {
+    display: block;
+  }
+  
+  .womenleftsidebar {
+    display: none;
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    overflow-y: auto;
+    background: white;
+    z-index: 1000;
+  }
+  
+  .womenleftsidebar.active {
+    display: block;
+  }
+  
+  .filter-header {
+    display: flex;
+  }
+  
+  .close-filters {
+    display: block;
+  }
+  
+  .womenrightsidebar {
+    width: 100%;
+    padding: 20px;
+    margin-top: 100px;
+  }
+  
+  .womencard {
+    width: 48%;
+    height: 500px;
+    margin-top: 20px;
+  }
+  
+   .index9upper {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+  
+  .index9div1, .index9div4, .index9div3 {
+    width: 100%;
+  }
+  
+  
+  
+}
+
+@media (max-width: 767px) {
+  .headerdiv {
+    height: 70px;
+  }
+  
+  #mainheader2 h1 {
+    font-size: 24px;
+    padding-top: 15px;
+  }
+  
+  #mainheader3 {
+    gap: 20px;
+    font-size: 24px;
+  }
+  
+  #mainheader3 h6 {
+    display: none;
+  }
+  
+  .women1bg {
+    padding-top: 70px;
+  }
+  
+  .womenbgdiv {
+    bottom: 150px;
+    font-size: 20px;
+  }
+  
+  .womenbgdiv h4 {
+    font-size: 28px;
+  }
+  
+  .womenrightsidebar {
+    padding: 15px;
+  }
+  
+  .womencard {
+    width: 100%;
+    height: 450px;
+  }
+  
+ 
+  
+  .mensidebardiv1 {
+    width: 120px;
+    font-size: 24px;
+  }
+  
+  .mensidebardiv2 {
+    width: 120px;
+    font-size: 20px;
+  }
+  
+  .subractsign2 {
+    margin-left: 80px;
+  }
+  
+  .mensidebardiv3 {
+    width: 150px;
+    font-size: 20px;
+  }
+  
+  .subractsign3 {
+    margin-left: 80px;
+  }
+  
+  .menbtn button {
+    margin-left: 180px;
+  }
+  
+  .index6circle {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .circle {
+    width: 30px;
+    height: 30px;
+  }
+  
+  .taginner {
+    width: 80px;
+    font-size: 14px;
+  }
+  .index8para1 {
+    height: auto;
+  }
+  
+  .index9inner {
+    flex-direction: column;
+  }
+  
+  .index9div {
+    width: 100%;
+  }
+  
+  .indexenddisplay {
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+  
+  
+ 
+}
+
+@media (max-width: 575px) {
+  .headerdiv {
+    height: 60px;
+  }
+  
+  #mainheader2 h1 {
+    font-size: 20px;
+    padding-top: 10px;
+  }
+  
+  #mainheader3 {
+    gap: 15px;
+    font-size: 20px;
+  }
+  
+  .womenbgdiv {
+    bottom: 120px;
+    font-size: 18px;
+  }
+  
+  .womenbgdiv h4 {
+    font-size: 24px;
+  }
+  
+  .womenbgdiv h6 {
+    font-size: 12px;
+  }
+  
+  .womencard {
+    height: 400px;
+  }
+  
+  .cardcontent {
+    font-size: 16px;
+  }
+  
+  .cardprice {
+    font-size: 16px;
+  }
+  
+  .icon {
+    padding: 10px;
+    font-size: 14px;
+  }
+  
+  
+  
+
+  
+  .mensidebardiv1 {
+    width: 100px;
+    font-size: 20px;
+  }
+  
+  .subtractsign {
+    font-size: 30px;
+  }
+  
+  .subractsign2 {
+    font-size: 24px;
+    margin-left: 60px;
+  }
+  
+  .subractsign3 {
+    margin-left: 50px;
+  }
+  
+  .menbtn button {
+    margin-left: 150px;
+  }
+  
+  .index6circle {
+    gap: 8px;
+  }
+  
+  .circle {
+    width: 25px;
+    height: 25px;
+  }
+  
+  .taginner {
+    width: 70px;
+    font-size: 12px;
+    padding-top: 5px;
+  }
+
+   .index9upper h6 {
+    font-size: 14px;
+  }
+  
+  .index9heading {
+    font-size: 16px;
+  }
+  
+  .index9para2, .index9para, .index9ul {
+    font-size: 14px;
+  }
+  
+  .index9input {
+    height: 45px;
+    font-size: 14px;
+  }
+
+
+
+}
+
+@media (max-width: 375px) {
+  .headerdiv {
+    height: 55px;
+  }
+  
+  #mainheader2 h1 {
+    font-size: 18px;
+  }
+  
+  #mainheader3 {
+    gap: 10px;
+    font-size: 18px;
+  }
+  
+  .womenbgdiv {
+    bottom: 100px;
+  }
+  
+  .womenbgdiv h4 {
+    font-size: 20px;
+  }
+  
+  .womencard {
+    height: 350px;
+  }
+  
+  .mensidebardiv1 {
+    width: 80px;
+    font-size: 18px;
+  }
+  
+  .mensidebardiv2 {
+    width: 100px;
+  }
+  
+  .mensidebardiv3 {
+    width: 120px;
+  }
+  
+  .menbtn button {
+    margin-left: 120px;
+  }
+}
